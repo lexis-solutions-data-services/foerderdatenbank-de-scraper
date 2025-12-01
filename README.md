@@ -18,13 +18,30 @@ Welcome to the Foerderdatenbank.de Scraper! This actor gathers structured fundin
 | Stat | Value |
 |------|-------|
 | **Version** | `0.0.2` |
-| **Last Update** | Nov 30, 2025 |
+| **Last Update** | Dec 1, 2025 |
 
 ---
 
 
 
 The scraper uses the expert search form on Foerderdatenbank.de, follows listing pages, and extracts detail pages. It normalizes contact info, provider links, and descriptive sections so you can monitor German funding programs across federal and state levels.
+
+
+## 💻 Integration Examples
+
+This repository includes example code showing how to integrate the `foerderdatenbank-de-scraper` actor into your projects.
+
+You can find example implementations in the [`examples/`](./examples) folder:
+- **TypeScript/JavaScript**: See [`examples/typescript/`](./examples/typescript) for a complete TypeScript example
+- **Python**: See [`examples/python/`](./examples/python) for a complete Python example
+
+Each example includes:
+- Ready-to-use code templates
+- Setup instructions
+- Documentation links
+
+---
+
 
 ## Use Cases
 
